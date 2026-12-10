@@ -8,8 +8,8 @@
   
 | Server  | Version | Support |
 |:--------:|:-------:|:--------:|
-| Spigot  | v1.0.x | ✅ |
-| Paper   | Latest | ✅ |
+| 😄  | v1.0.x | ✅ |
+| 🤣  | Latest | ✅ |
 | Others  | -      | ❓ |
 </div>
 
